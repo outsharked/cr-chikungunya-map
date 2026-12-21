@@ -58,7 +58,7 @@ text{font-family:Overpass,system-ui,sans-serif;pointer-events:none}
 @media(max-width:600px){#stage{height:auto;min-height:0;aspect-ratio:1/1.15}#ramp span{width:30px}#key{left:10px;bottom:8px}table{font-size:14px}}
 #share{border-top:1px solid var(--line);padding-top:16px;margin-top:4px}#share label{display:block;font-weight:600;margin-bottom:6px}
 #share form>div,#own>div{display:flex;gap:6px}#share input{flex:1;font:inherit;height:44px;padding:0 10px;border:1px solid var(--soft);border-radius:6px;background:var(--field);color:var(--ink)}#share button{flex:none;min-height:44px}
-#share .t{background:none;color:var(--act);text-decoration:underline;padding:2px 14px 2px 0;font-size:14px}#own p{margin:4px 0 0}
+#share .t,#mq{background:none;color:var(--act);text-decoration:underline;padding:2px 14px 2px 0;font-size:14px}#own p{margin:4px 0 0}
 #smsg{font-size:14px;margin:8px 0;min-height:1.4em}#mine a{display:block;padding:8px 0}#mine b{display:block;margin-top:6px}#by{margin:-4px 0 10px;font-size:14px;color:var(--soft)}
 [hidden]{display:none!important}
 #rn{font:inherit;width:100%}
@@ -72,3 +72,6 @@ header>div{display:flex;flex-wrap:wrap;gap:4px 20px;align-items:center;justify-c
 .tabs{display:flex;margin-bottom:18px}.tabs button{flex:1;border-radius:0;background:#e3ecec;color:#083f4a}.tabs button:first-child{border-radius:6px 0 0 6px}.tabs button:last-child{border-radius:0 6px 6px 0}.tabs button[aria-pressed=true]{background:#083f4a;color:#fff}
 #pr .hint{margin:4px 0 10px;font-size:14px}#pr table{font-size:15px}#pr tr{cursor:default}
 #more{grid-template-columns:minmax(0,1fr)}@media(min-width:901px){#more>div{columns:2;column-gap:48px}#more h2{column-span:all}#more p{break-inside:avoid}}
+#mosq{position:fixed;left:0;top:0;width:400px;height:300px;pointer-events:none;z-index:50;will-change:transform}#mosq svg{width:100%;height:100%;overflow:visible;filter:drop-shadow(0 14px 10px #0005)}
+.mq-w1{animation:mq .07s linear infinite alternate}.mq-w2{animation:mq .07s linear -.03s infinite alternate}@keyframes mq{from{transform:rotate(-26deg) scaleY(1)}to{transform:rotate(16deg) scaleY(.7)}}
+html:has(#mosq){overflow-x:clip}

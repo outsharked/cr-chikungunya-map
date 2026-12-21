@@ -42,6 +42,11 @@ It checks twice a day and pushes the data to that branch. The web container then
 `scripts/profiles.py` stores named destination lists. Anyone with the link (`/?p=<id>`) can view one; editing needs the
 key kept in the creator's browser, so a profile can't be edited from another device. Profiles are not listed anywhere.
 
+## The mosquito
+
+One flies at the screen every 1 to 5 minutes (`site/mosquito.js`). Add `?mosquito` to the address to see one
+after another, or `?mosquito=visit`, `buzz`, `return` or `circle` for one kind. It stays away for visitors who ask for reduced motion, and a button at the bottom of the page turns it off.
+
 ## Limits
 
 - Named outbreaks (`outbreaks` in `update.py`) come from news reports and are maintained by hand.
