@@ -79,3 +79,5 @@ html:has(#mosq){overflow-x:clip}
 header{padding-left:20px;padding-right:20px}header p{max-width:none;text-wrap:pretty}#stale{padding-left:20px;padding-right:20px}
 #more{padding-left:20px;padding-right:20px}#more>div{max-width:1320px}
 @media(prefers-color-scheme:dark){.tabs button{background:#14606e;color:#fff}.tabs button[aria-pressed=true]{background:#fff;color:#083f4a}#pr tbody tr:hover,#pr tbody tr:focus{background:#14404a!important}}
+/* the page stays put when the side panel reaches its end */
+@media(min-width:901px){aside{overscroll-behavior:contain}}

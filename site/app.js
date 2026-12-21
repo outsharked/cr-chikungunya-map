@@ -81,6 +81,10 @@ svg.call(zoom);
 $("#zin").onclick = () => svg.transition().duration(250).call(zoom.scaleBy, 1.7);
 $("#zout").onclick = () => svg.transition().duration(250).call(zoom.scaleBy, 1 / 1.7);
 $("#zfit").onclick = () => svg.transition().duration(400).call(zoom.transform, d3.zoomIdentity);
+// At the zoom limits d3 lets the wheel through and the page would scroll instead
+svg.node().addEventListener("wheel", e => e.preventDefault(), {passive: false});
+// Reloading starts at the top rather than at the old scroll position
+if ("scrollRestoration" in history) history.scrollRestoration = "manual";
 const goto = (lat, lon, z = 5) => svg.transition().duration(600).call(zoom.transform, d3.zoomIdentity.translate(VW / 2, VH / 2).scale(z).translate(-X(lon), -Y(lat)));
 const fix = d => `translate(${d.x},${d.y}) scale(${1 / (k * px)})`;
 function rescale() {
