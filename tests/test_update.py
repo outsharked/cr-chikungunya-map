@@ -59,4 +59,20 @@ class T(unittest.TestCase):
         self.run_it("2026-12-21"); self.down = True
         d, s = self.run_it("2026-12-22"); self.assertEqual((s["problems"], d["weeks"][-1]["total"]), ({}, 1796))
         self.assertIn("unreachable", self.run_it("2026-12-24")[1]["problems"]); self.run_it("2026-12-25"); self.assertEqual(len(self.alerts), 1)
+class Fetch(unittest.TestCase):
+    def test_copy_and_reject(self):
+        import shutil, functools; from http.server import SimpleHTTPRequestHandler
+        with tempfile.TemporaryDirectory() as src, tempfile.TemporaryDirectory() as out:
+            class Q(SimpleHTTPRequestHandler):
+                def log_message(s, *a): pass
+            for f in "data.json", "data-2026.json", "status.json": shutil.copy(f"{ROOT}/site/{f}", src)
+            srv = ThreadingHTTPServer(("127.0.0.1", 0), functools.partial(Q, directory=src)); threading.Thread(target=srv.serve_forever, daemon=True).start()
+            go = lambda: subprocess.run([sys.executable, "scripts/fetch.py"], cwd=ROOT, capture_output=True, env={**os.environ, "DATA_DIR": out, "DATA_URL": f"http://127.0.0.1:{srv.server_port}"}).returncode
+            read = lambda d: {f: open(f"{d}/{f}", "rb").read() for f in sorted(os.listdir(d))}
+            self.assertEqual(go(), 0); good = read(out); self.assertEqual(good, read(src))
+            for name, text in ("data-2026.json", "<html>"), ("data.json", '{"years": [2026], "weeks": []}'), ("status.json", "{}"):
+                keep = open(f"{src}/{name}", "rb").read(); open(f"{src}/{name}", "w").write(text)
+                self.assertNotEqual(go(), 0, name); self.assertEqual(read(out), good); open(f"{src}/{name}", "wb").write(keep)
+            srv.shutdown(); srv.server_close()
+
 if __name__ == "__main__": unittest.main()

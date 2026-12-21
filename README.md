@@ -17,6 +17,17 @@ bulletins, extracts the chikungunya section, and checks it against the published
 and `RAILWAY_CR_CHIK_SERVICE_ID`. **Add a volume mounted at `/data`**: it holds the shared
 profiles (`profiles.db`), which are otherwise lost on every redeploy.
 
+### When the Ministry's site refuses the web host
+
+It returns 403 to some cloud providers, Railway included. Run the publisher somewhere it does accept:
+
+    TARGET=publisher ./build.sh cr-chik-publisher
+    docker run -d -v cr-chik-pub:/data -v /path/to/deploy_key:/key:ro \
+      -e DATA_REPO=git@github.com:OWNER/REPO.git -e DATA_BRANCH=data cr-chik-publisher
+
+It checks twice a day and pushes the data to that branch. The web container then reads it with
+`DATA_URL=https://raw.githubusercontent.com/OWNER/REPO/data`, every 30 minutes.
+
 ## Staying current
 
 - A bulletin that can't be read, or whose numbers don't add up, is skipped and the map keeps its last good data.

@@ -15,7 +15,12 @@ envsubst '${PORT} ${DATA_DIR}' < /etc/nginx/nginx.conf.template > /etc/nginx/con
 
 # Check for a new weekly bulletin at start and every 12 hours. If the check
 # or its validation fails, the previous data.json stays in place.
+# With DATA_URL set, copy already published data from there instead.
 (
+  while [ -n "${DATA_URL:-}" ]; do
+    python3 /app/scripts/fetch.py || echo "Copy failed; keeping the current data."
+    sleep "${REFRESH_SECONDS:-1800}"
+  done
   while true; do
     python3 /app/scripts/update.py || echo "Bulletin check failed; keeping the current data."
     sleep "${REFRESH_SECONDS:-43200}"
