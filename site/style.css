@@ -75,3 +75,7 @@ header>div{display:flex;flex-wrap:wrap;gap:4px 20px;align-items:center;justify-c
 #mosq{position:fixed;left:0;top:0;width:400px;height:300px;pointer-events:none;z-index:50;will-change:transform}#mosq svg{width:100%;height:100%;overflow:visible;filter:drop-shadow(0 14px 10px #0005)}
 .mq-w1{animation:mq .07s linear infinite alternate}.mq-w2{animation:mq .07s linear -.03s infinite alternate}@keyframes mq{from{transform:rotate(-26deg) scaleY(1)}to{transform:rotate(16deg) scaleY(.7)}}
 html:has(#mosq){overflow-x:clip}
+/* line the text up with the map, which runs the full width of the window */
+header{padding-left:20px;padding-right:20px}header p{max-width:none;text-wrap:pretty}#stale{padding-left:20px;padding-right:20px}
+#more{padding-left:20px;padding-right:20px}#more>div{max-width:1320px}
+@media(prefers-color-scheme:dark){.tabs button{background:#14606e;color:#fff}.tabs button[aria-pressed=true]{background:#fff;color:#083f4a}#pr tbody tr:hover,#pr tbody tr:focus{background:#14404a!important}}
