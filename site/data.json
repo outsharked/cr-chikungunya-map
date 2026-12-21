@@ -1,0 +1,1873 @@
+{
+"year": 2026,
+"years": [
+2026
+],
+"latest": true,
+"last": 48,
+"index": "https://www.ministeriodesalud.go.cr/index.php/biblioteca-de-archivos-left/documentos-ministerio-de-salud/material-informativo/material-publicado/boletines/boletines-vigilancia-vs-enfermedades-de-transmision-vectorial/boletines-epidemiologicos-2026",
+"weeks": [
+{
+"w": 4,
+"end": "2026-01-31",
+"total": 2,
+"reg": {
+"Chorotega": 0,
+"Central Norte": 0,
+"Central Sur": 0,
+"Pacífico Central": 2,
+"Huetar Caribe": 0,
+"Huetar Norte": 0,
+"Central Occidente": 0,
+"Central Este": 0,
+"Brunca": 0
+},
+"cant": {
+"602": 2
+},
+"complete": true,
+"conf": 2,
+"src": "https://www.ministeriodesalud.go.cr/index.php/biblioteca-de-archivos-left/documentos-ministerio-de-salud/material-informativo/material-publicado/boletines/boletines-vigilancia-vs-enfermedades-de-transmision-vectorial/boletines-epidemiologicos-2026/10064-boletin-epidemiologico-n-5-6/file",
+"pub": "13 de febrero de 2026"
+},
+{
+"w": 11,
+"end": "2026-03-21",
+"total": 3,
+"reg": {
+"Chorotega": 1,
+"Central Norte": 0,
+"Central Sur": 0,
+"Pacífico Central": 2,
+"Huetar Caribe": 0,
+"Huetar Norte": 0,
+"Central Occidente": 0,
+"Central Este": 0,
+"Brunca": 0
+},
+"cant": {
+"602": 2,
+"505": 1
+},
+"complete": true,
+"conf": 3,
+"src": "https://www.ministeriodesalud.go.cr/index.php/biblioteca-de-archivos-left/documentos-ministerio-de-salud/material-informativo/material-publicado/boletines/boletines-vigilancia-vs-enfermedades-de-transmision-vectorial/boletines-epidemiologicos-2026/10220-boletin-epidemiologico-n-12-7/file",
+"pub": "10 de abril de 2026"
+},
+{
+"w": 17,
+"end": "2026-05-02",
+"total": 7,
+"reg": {
+"Chorotega": 1,
+"Central Norte": 1,
+"Central Sur": 3,
+"Pacífico Central": 2,
+"Huetar Caribe": 0,
+"Huetar Norte": 0,
+"Central Occidente": 0,
+"Central Este": 0,
+"Brunca": 0
+},
+"cant": {},
+"complete": false,
+"conf": 7,
+"src": "https://www.ministeriodesalud.go.cr/index.php/biblioteca-de-archivos-left/documentos-ministerio-de-salud/material-informativo/material-publicado/boletines/boletines-vigilancia-vs-enfermedades-de-transmision-vectorial/boletines-epidemiologicos-2026/10324-boletin-epidemiologico-n-17-7/file",
+"pub": "15 de mayo de 2026"
+},
+{
+"w": 18,
+"end": "2026-05-09",
+"total": 9,
+"reg": {
+"Chorotega": 1,
+"Central Norte": 1,
+"Central Sur": 3,
+"Pacífico Central": 2,
+"Huetar Caribe": 0,
+"Huetar Norte": 0,
+"Central Occidente": 2,
+"Central Este": 0,
+"Brunca": 0
+},
+"cant": {
+"602": 2,
+"505": 1,
+"401": 1,
+"110": 1,
+"113": 1,
+"101": 1,
+"202": 2
+},
+"complete": true,
+"conf": 9,
+"src": "https://www.ministeriodesalud.go.cr/index.php/biblioteca-de-archivos-left/documentos-ministerio-de-salud/material-informativo/material-publicado/boletines/boletines-vigilancia-vs-enfermedades-de-transmision-vectorial/boletines-epidemiologicos-2026/10339-boletin-epidemiologico-n-18-7/file",
+"pub": "22 de mayo de 2026"
+},
+{
+"w": 19,
+"end": "2026-05-16",
+"total": 9,
+"reg": {
+"Chorotega": 1,
+"Central Norte": 1,
+"Central Sur": 3,
+"Pacífico Central": 2,
+"Huetar Caribe": 0,
+"Huetar Norte": 0,
+"Central Occidente": 2,
+"Central Este": 0,
+"Brunca": 0
+},
+"cant": {
+"602": 2,
+"505": 1,
+"401": 1,
+"110": 1,
+"113": 1,
+"101": 1,
+"202": 2
+},
+"complete": true,
+"conf": 9,
+"src": "https://www.ministeriodesalud.go.cr/index.php/biblioteca-de-archivos-left/documentos-ministerio-de-salud/material-informativo/material-publicado/boletines/boletines-vigilancia-vs-enfermedades-de-transmision-vectorial/boletines-epidemiologicos-2026/10346-boletin-epidemiologico-n-19-7/file",
+"pub": "29 de mayo de 2026"
+},
+{
+"w": 20,
+"end": "2026-05-23",
+"total": 10,
+"reg": {
+"Chorotega": 1,
+"Central Norte": 2,
+"Central Sur": 3,
+"Pacífico Central": 2,
+"Huetar Caribe": 0,
+"Huetar Norte": 0,
+"Central Occidente": 2,
+"Central Este": 0,
+"Brunca": 0
+},
+"cant": {
+"602": 2,
+"505": 1,
+"401": 1,
+"110": 1,
+"113": 1,
+"101": 1,
+"202": 2,
+"201": 1
+},
+"complete": true,
+"conf": 10,
+"src": "https://www.ministeriodesalud.go.cr/index.php/biblioteca-de-archivos-left/documentos-ministerio-de-salud/material-informativo/material-publicado/boletines/boletines-vigilancia-vs-enfermedades-de-transmision-vectorial/boletines-epidemiologicos-2026/10359-boletin-epidemiologico-n-20-7/file",
+"pub": "5 de junio de 2026"
+},
+{
+"w": 21,
+"end": "2026-05-30",
+"total": 11,
+"reg": {
+"Chorotega": 1,
+"Central Norte": 3,
+"Central Sur": 3,
+"Pacífico Central": 2,
+"Huetar Caribe": 0,
+"Huetar Norte": 0,
+"Central Occidente": 2,
+"Central Este": 0,
+"Brunca": 0
+},
+"cant": {
+"602": 2,
+"505": 1,
+"401": 1,
+"110": 1,
+"113": 1,
+"101": 1,
+"202": 2,
+"201": 2
+},
+"complete": true,
+"conf": 11,
+"src": "https://www.ministeriodesalud.go.cr/index.php/biblioteca-de-archivos-left/documentos-ministerio-de-salud/material-informativo/material-publicado/boletines/boletines-vigilancia-vs-enfermedades-de-transmision-vectorial/boletines-epidemiologicos-2026/10364-boletin-epidemiologico-n-21-6/file",
+"pub": "12 de junio de 2026"
+},
+{
+"w": 22,
+"end": "2026-06-06",
+"total": 11,
+"reg": {
+"Chorotega": 1,
+"Central Norte": 3,
+"Central Sur": 3,
+"Pacífico Central": 2,
+"Huetar Caribe": 0,
+"Huetar Norte": 0,
+"Central Occidente": 2,
+"Central Este": 0,
+"Brunca": 0
+},
+"cant": {
+"602": 2,
+"505": 1,
+"401": 1,
+"110": 1,
+"113": 1,
+"101": 1,
+"202": 2,
+"201": 2
+},
+"complete": true,
+"conf": 11,
+"src": "https://www.ministeriodesalud.go.cr/index.php/biblioteca-de-archivos-left/documentos-ministerio-de-salud/material-informativo/material-publicado/boletines/boletines-vigilancia-vs-enfermedades-de-transmision-vectorial/boletines-epidemiologicos-2026/10455-boletin-epidemiologico-n-22-7/file",
+"pub": "19 de junio de 2026"
+},
+{
+"w": 23,
+"end": "2026-06-13",
+"total": 11,
+"reg": {
+"Chorotega": 1,
+"Central Norte": 3,
+"Central Sur": 3,
+"Pacífico Central": 2,
+"Huetar Caribe": 0,
+"Huetar Norte": 0,
+"Central Occidente": 2,
+"Central Este": 0,
+"Brunca": 0
+},
+"cant": {
+"602": 2,
+"505": 1,
+"401": 1,
+"110": 1,
+"113": 1,
+"101": 1,
+"202": 2,
+"201": 2
+},
+"complete": true,
+"conf": 11,
+"src": "https://www.ministeriodesalud.go.cr/index.php/biblioteca-de-archivos-left/documentos-ministerio-de-salud/material-informativo/material-publicado/boletines/boletines-vigilancia-vs-enfermedades-de-transmision-vectorial/boletines-epidemiologicos-2026/10464-boletin-epidemiologico-n-23-7/file",
+"pub": "26 de junio de 2026"
+},
+{
+"w": 24,
+"end": "2026-06-20",
+"total": 11,
+"reg": {
+"Chorotega": 1,
+"Central Norte": 3,
+"Central Sur": 3,
+"Pacífico Central": 2,
+"Huetar Caribe": 0,
+"Huetar Norte": 0,
+"Central Occidente": 2,
+"Central Este": 0,
+"Brunca": 0
+},
+"cant": {
+"602": 2,
+"505": 1,
+"401": 1,
+"110": 1,
+"113": 1,
+"101": 1,
+"202": 2,
+"201": 2
+},
+"complete": true,
+"conf": 11,
+"src": "https://www.ministeriodesalud.go.cr/index.php/biblioteca-de-archivos-left/documentos-ministerio-de-salud/material-informativo/material-publicado/boletines/boletines-vigilancia-vs-enfermedades-de-transmision-vectorial/boletines-epidemiologicos-2026/10485-boletin-epidemiologico-n-24-7/file",
+"pub": "3 de julio de 2026"
+},
+{
+"w": 26,
+"end": "2026-07-04",
+"total": 21,
+"reg": {
+"Chorotega": 3,
+"Central Norte": 9,
+"Central Sur": 3,
+"Pacífico Central": 2,
+"Huetar Caribe": 2,
+"Huetar Norte": 0,
+"Central Occidente": 2,
+"Central Este": 0,
+"Brunca": 0
+},
+"cant": {
+"201": 6,
+"202": 2,
+"203": 2,
+"502": 2,
+"602": 2,
+"505": 1,
+"101": 1,
+"110": 1,
+"113": 1,
+"705": 1,
+"706": 1,
+"401": 1
+},
+"complete": true,
+"conf": 21,
+"src": "https://www.ministeriodesalud.go.cr/index.php/biblioteca-de-archivos-left/documentos-ministerio-de-salud/material-informativo/material-publicado/boletines/boletines-vigilancia-vs-enfermedades-de-transmision-vectorial/boletines-epidemiologicos-2026/10504-boletin-epidemiologico-n-25-6/file",
+"pub": "17 de julio de 2026"
+},
+{
+"w": 27,
+"end": "2026-07-11",
+"total": 39,
+"reg": {
+"Chorotega": 14,
+"Central Norte": 16,
+"Central Sur": 5,
+"Pacífico Central": 2,
+"Huetar Caribe": 0,
+"Huetar Norte": 0,
+"Central Occidente": 2,
+"Central Este": 0,
+"Brunca": 0
+},
+"cant": {},
+"complete": false,
+"conf": 39,
+"src": "https://www.ministeriodesalud.go.cr/index.php/biblioteca-de-archivos-left/documentos-ministerio-de-salud/material-informativo/material-publicado/boletines/boletines-vigilancia-vs-enfermedades-de-transmision-vectorial/boletines-epidemiologicos-2026/10513-boletin-epidemiologico-n-26-6/file",
+"pub": "24 de julio de 2026"
+},
+{
+"w": 28,
+"end": "2026-07-18",
+"total": 48,
+"reg": {
+"Chorotega": 18,
+"Central Norte": 18,
+"Central Sur": 6,
+"Pacífico Central": 2,
+"Huetar Caribe": 0,
+"Huetar Norte": 1,
+"Central Occidente": 3,
+"Central Este": 0,
+"Brunca": 0
+},
+"cant": {},
+"complete": false,
+"conf": 48,
+"src": "https://www.ministeriodesalud.go.cr/index.php/biblioteca-de-archivos-left/documentos-ministerio-de-salud/material-informativo/material-publicado/boletines/boletines-vigilancia-vs-enfermedades-de-transmision-vectorial/boletines-epidemiologicos-2026/10523-boletin-epidemiologico-n-27-7/file",
+"pub": "31 de julio de 2026"
+},
+{
+"w": 29,
+"end": "2026-07-25",
+"total": 113,
+"reg": {
+"Chorotega": 56,
+"Central Norte": 33,
+"Central Sur": 9,
+"Pacífico Central": 2,
+"Huetar Caribe": 3,
+"Huetar Norte": 4,
+"Central Occidente": 3,
+"Central Este": 3,
+"Brunca": 0
+},
+"cant": {},
+"complete": false,
+"conf": 71,
+"src": "https://www.ministeriodesalud.go.cr/index.php/biblioteca-de-archivos-left/documentos-ministerio-de-salud/material-informativo/material-publicado/boletines/boletines-vigilancia-vs-enfermedades-de-transmision-vectorial/boletines-epidemiologicos-2026/10532-boletin-epidemiologico-n-28-6/file",
+"pub": "7 de agosto de 2026"
+},
+{
+"w": 30,
+"end": "2026-08-01",
+"total": 134,
+"reg": {
+"Chorotega": 45,
+"Central Norte": 63,
+"Central Sur": 11,
+"Pacífico Central": 2,
+"Huetar Caribe": 3,
+"Huetar Norte": 4,
+"Central Occidente": 3,
+"Central Este": 3,
+"Brunca": 0
+},
+"cant": {},
+"complete": false,
+"conf": 84,
+"src": "https://www.ministeriodesalud.go.cr/index.php/biblioteca-de-archivos-left/documentos-ministerio-de-salud/material-informativo/material-publicado/boletines/boletines-vigilancia-vs-enfermedades-de-transmision-vectorial/boletines-epidemiologicos-2026/10565-boletin-epidemiologico-n-29-7/file",
+"pub": "14 de agosto de 2026"
+},
+{
+"w": 31,
+"end": "2026-08-08",
+"total": 164,
+"reg": {
+"Chorotega": 65,
+"Central Norte": 65,
+"Central Sur": 14,
+"Pacífico Central": 3,
+"Huetar Caribe": 4,
+"Huetar Norte": 4,
+"Central Occidente": 5,
+"Central Este": 4,
+"Brunca": 0
+},
+"cant": {},
+"complete": false,
+"conf": 110,
+"src": "https://www.ministeriodesalud.go.cr/index.php/biblioteca-de-archivos-left/documentos-ministerio-de-salud/material-informativo/material-publicado/boletines/boletines-vigilancia-vs-enfermedades-de-transmision-vectorial/boletines-epidemiologicos-2026/10592-boletin-epidemiologico-n-30-6/file",
+"pub": "21 de agosto de 2026"
+},
+{
+"w": 32,
+"end": "2026-08-15",
+"total": 189,
+"reg": {
+"Chorotega": 90,
+"Central Norte": 55,
+"Central Sur": 19,
+"Pacífico Central": 5,
+"Huetar Caribe": 4,
+"Huetar Norte": 6,
+"Central Occidente": 5,
+"Central Este": 5,
+"Brunca": 0
+},
+"cant": {
+"201": 45,
+"503": 36,
+"505": 35,
+"510": 10,
+"101": 9
+},
+"complete": false,
+"conf": 141,
+"src": "https://www.ministeriodesalud.go.cr/index.php/biblioteca-de-archivos-left/documentos-ministerio-de-salud/material-informativo/material-publicado/boletines/boletines-vigilancia-vs-enfermedades-de-transmision-vectorial/boletines-epidemiologicos-2026/10634-boletin-epidemiologico-n-31-7/file",
+"pub": "28 de agosto de 2026"
+},
+{
+"w": 33,
+"end": "2026-08-22",
+"total": 245,
+"reg": {
+"Chorotega": 117,
+"Central Norte": 74,
+"Central Sur": 28,
+"Pacífico Central": 5,
+"Huetar Caribe": 4,
+"Huetar Norte": 6,
+"Central Occidente": 6,
+"Central Este": 5,
+"Brunca": 0
+},
+"cant": {
+"201": 59,
+"503": 40,
+"505": 40,
+"510": 18,
+"101": 13
+},
+"complete": false,
+"conf": 184,
+"src": "https://www.ministeriodesalud.go.cr/index.php/biblioteca-de-archivos-left/documentos-ministerio-de-salud/material-informativo/material-publicado/boletines/boletines-vigilancia-vs-enfermedades-de-transmision-vectorial/boletines-epidemiologicos-2026/10650-boletin-epidemiologico-n-32-7/file",
+"pub": "4 de setiembre de 2026"
+},
+{
+"w": 34,
+"end": "2026-08-29",
+"total": 300,
+"reg": {
+"Chorotega": 158,
+"Central Norte": 84,
+"Central Sur": 32,
+"Pacífico Central": 6,
+"Huetar Caribe": 4,
+"Huetar Norte": 6,
+"Central Occidente": 5,
+"Central Este": 5,
+"Brunca": 0
+},
+"cant": {
+"201": 65,
+"505": 54,
+"503": 41,
+"510": 39,
+"101": 18
+},
+"complete": false,
+"conf": 197,
+"src": "https://www.ministeriodesalud.go.cr/index.php/biblioteca-de-archivos-left/documentos-ministerio-de-salud/material-informativo/material-publicado/boletines/boletines-vigilancia-vs-enfermedades-de-transmision-vectorial/boletines-epidemiologicos-2026/10686-boletin-epidemiologico-n-33-6/file",
+"pub": "9 de setiembre de 2026"
+},
+{
+"w": 35,
+"end": "2026-09-05",
+"total": 367,
+"reg": {
+"Chorotega": 191,
+"Central Norte": 82,
+"Central Sur": 48,
+"Pacífico Central": 18,
+"Huetar Caribe": 3,
+"Huetar Norte": 16,
+"Central Occidente": 4,
+"Central Este": 5,
+"Brunca": 0
+},
+"cant": {
+"201": 64,
+"510": 63,
+"505": 57,
+"503": 43,
+"101": 33
+},
+"complete": false,
+"conf": 266,
+"src": "https://www.ministeriodesalud.go.cr/index.php/biblioteca-de-archivos-left/documentos-ministerio-de-salud/material-informativo/material-publicado/boletines/boletines-vigilancia-vs-enfermedades-de-transmision-vectorial/boletines-epidemiologicos-2026/11186-boletin-epidemiologico-n-34-6/file",
+"pub": "18 de setiembre de 2026"
+},
+{
+"w": 36,
+"end": "2026-09-12",
+"total": 467,
+"reg": {
+"Chorotega": 262,
+"Central Norte": 95,
+"Central Sur": 58,
+"Pacífico Central": 19,
+"Huetar Caribe": 2,
+"Huetar Norte": 18,
+"Central Occidente": 7,
+"Central Este": 6,
+"Brunca": 0
+},
+"cant": {
+"510": 134,
+"201": 75,
+"505": 57,
+"503": 43,
+"101": 40,
+"507": 15
+},
+"complete": false,
+"conf": 324,
+"src": "https://www.ministeriodesalud.go.cr/index.php/biblioteca-de-archivos-left/documentos-ministerio-de-salud/material-informativo/material-publicado/boletines/boletines-vigilancia-vs-enfermedades-de-transmision-vectorial/boletines-epidemiologicos-2026/11195-boletin-epidemiologico-n-35-6/file",
+"pub": "25 de setiembre de 2026"
+},
+{
+"w": 37,
+"end": "2026-09-19",
+"total": 620,
+"reg": {
+"Chorotega": 327,
+"Central Norte": 149,
+"Central Sur": 73,
+"Pacífico Central": 31,
+"Huetar Caribe": 2,
+"Huetar Norte": 24,
+"Central Occidente": 7,
+"Central Este": 7,
+"Brunca": 0
+},
+"cant": {
+"510": 184,
+"201": 118,
+"505": 64,
+"503": 49,
+"101": 44
+},
+"complete": false,
+"conf": 420,
+"src": "https://www.ministeriodesalud.go.cr/index.php/biblioteca-de-archivos-left/documentos-ministerio-de-salud/material-informativo/material-publicado/boletines/boletines-vigilancia-vs-enfermedades-de-transmision-vectorial/boletines-epidemiologicos-2026/11218-boletin-epidemiologico-n-36-7/file",
+"pub": "02 de octubre de 2026"
+},
+{
+"w": 38,
+"end": "2026-09-26",
+"total": 690,
+"reg": {
+"Chorotega": 405,
+"Central Norte": 111,
+"Central Sur": 93,
+"Pacífico Central": 41,
+"Huetar Caribe": 2,
+"Huetar Norte": 22,
+"Central Occidente": 6,
+"Central Este": 9,
+"Brunca": 1
+},
+"cant": {
+"510": 253,
+"201": 75,
+"505": 73,
+"101": 58,
+"503": 49
+},
+"complete": false,
+"conf": 539,
+"src": "https://www.ministeriodesalud.go.cr/index.php/biblioteca-de-archivos-left/documentos-ministerio-de-salud/material-informativo/material-publicado/boletines/boletines-vigilancia-vs-enfermedades-de-transmision-vectorial/boletines-epidemiologicos-2026/11231-boletin-epidemiologico-n-37-6/file",
+"pub": "9 de octubre de 2026"
+},
+{
+"w": 39,
+"end": "2026-10-03",
+"total": 805,
+"reg": {
+"Chorotega": 492,
+"Central Norte": 123,
+"Central Sur": 102,
+"Pacífico Central": 42,
+"Huetar Caribe": 2,
+"Huetar Norte": 26,
+"Central Occidente": 7,
+"Central Este": 10,
+"Brunca": 1
+},
+"cant": {
+"510": 327,
+"201": 89,
+"505": 81,
+"101": 59,
+"503": 49
+},
+"complete": false,
+"conf": 638,
+"src": "https://www.ministeriodesalud.go.cr/index.php/biblioteca-de-archivos-left/documentos-ministerio-de-salud/material-informativo/material-publicado/boletines/boletines-vigilancia-vs-enfermedades-de-transmision-vectorial/boletines-epidemiologicos-2026/11238-boletin-epidemiologico-n-38-4/file",
+"pub": "16 de octubre de 2026"
+},
+{
+"w": 40,
+"end": "2026-10-10",
+"total": 923,
+"reg": {
+"Chorotega": 561,
+"Central Norte": 146,
+"Central Sur": 110,
+"Pacífico Central": 39,
+"Huetar Caribe": 5,
+"Huetar Norte": 36,
+"Central Occidente": 14,
+"Central Este": 9,
+"Brunca": 3
+},
+"cant": {
+"510": 387,
+"201": 106,
+"505": 84,
+"101": 63,
+"503": 51,
+"214": 23
+},
+"complete": false,
+"conf": 721,
+"src": "https://www.ministeriodesalud.go.cr/index.php/biblioteca-de-archivos-left/documentos-ministerio-de-salud/material-informativo/material-publicado/boletines/boletines-vigilancia-vs-enfermedades-de-transmision-vectorial/boletines-epidemiologicos-2026/11248-boletin-epidemiologico-n-39-4/file",
+"pub": "23 de octubre de 2026"
+},
+{
+"w": 41,
+"end": "2026-10-17",
+"total": 974,
+"reg": {
+"Chorotega": 576,
+"Central Norte": 157,
+"Central Sur": 116,
+"Pacífico Central": 42,
+"Huetar Caribe": 6,
+"Huetar Norte": 42,
+"Central Occidente": 21,
+"Central Este": 11,
+"Brunca": 3
+},
+"cant": {
+"510": 390,
+"201": 114,
+"505": 83,
+"101": 65,
+"503": 59,
+"214": 24
+},
+"complete": false,
+"conf": 847,
+"src": "https://www.ministeriodesalud.go.cr/index.php/biblioteca-de-archivos-left/documentos-ministerio-de-salud/material-informativo/material-publicado/boletines/boletines-vigilancia-vs-enfermedades-de-transmision-vectorial/boletines-epidemiologicos-2026/11266-boletin-epidemiologico-n-40-6/file",
+"pub": "30 de octubre de 2026"
+},
+{
+"w": 42,
+"end": "2026-10-24",
+"total": 1049,
+"reg": {
+"Chorotega": 602,
+"Central Norte": 186,
+"Central Sur": 127,
+"Pacífico Central": 45,
+"Huetar Caribe": 7,
+"Huetar Norte": 46,
+"Central Occidente": 22,
+"Central Este": 11,
+"Brunca": 3
+},
+"cant": {
+"510": 389,
+"201": 136,
+"505": 90,
+"101": 71,
+"503": 64,
+"214": 27
+},
+"complete": false,
+"conf": 916,
+"src": "https://www.ministeriodesalud.go.cr/index.php/biblioteca-de-archivos-left/documentos-ministerio-de-salud/material-informativo/material-publicado/boletines/boletines-vigilancia-vs-enfermedades-de-transmision-vectorial/boletines-epidemiologicos-2026/11307-boletin-epidemiologico-n-41-5/file",
+"pub": "6 de noviembre de 2026"
+},
+{
+"w": 43,
+"end": "2026-10-31",
+"total": 1176,
+"reg": {
+"Chorotega": 696,
+"Central Norte": 198,
+"Central Sur": 138,
+"Pacífico Central": 46,
+"Huetar Caribe": 7,
+"Huetar Norte": 48,
+"Central Occidente": 24,
+"Central Este": 16,
+"Brunca": 3
+},
+"cant": {
+"510": 433,
+"201": 144,
+"505": 118,
+"503": 77,
+"101": 72
+},
+"complete": false,
+"conf": null,
+"src": "https://www.ministeriodesalud.go.cr/index.php/biblioteca-de-archivos-left/documentos-ministerio-de-salud/material-informativo/material-publicado/boletines/boletines-vigilancia-vs-enfermedades-de-transmision-vectorial/boletines-epidemiologicos-2026/11311-boletin-epidemiologico-n-42-6/file",
+"pub": "13 de noviembre de 2026"
+},
+{
+"w": 44,
+"end": "2026-11-07",
+"total": 1305,
+"reg": {
+"Chorotega": 749,
+"Central Norte": 239,
+"Central Sur": 163,
+"Pacífico Central": 50,
+"Huetar Caribe": 9,
+"Huetar Norte": 47,
+"Central Occidente": 24,
+"Central Este": 20,
+"Brunca": 4
+},
+"cant": {
+"510": 449,
+"201": 178,
+"505": 138,
+"101": 79,
+"503": 76
+},
+"complete": false,
+"conf": null,
+"src": "https://www.ministeriodesalud.go.cr/index.php/biblioteca-de-archivos-left/documentos-ministerio-de-salud/material-informativo/material-publicado/boletines/boletines-vigilancia-vs-enfermedades-de-transmision-vectorial/boletines-epidemiologicos-2026/11331-boletin-epidemiologico-mensual-n-43/file",
+"pub": "20 de noviembre de 2026"
+},
+{
+"w": 45,
+"end": "2026-11-14",
+"total": 1455,
+"reg": {
+"Chorotega": 819,
+"Central Norte": 271,
+"Central Sur": 202,
+"Pacífico Central": 56,
+"Huetar Caribe": 9,
+"Huetar Norte": 47,
+"Central Occidente": 25,
+"Central Este": 22,
+"Brunca": 4
+},
+"cant": {
+"510": 460,
+"201": 204,
+"505": 178,
+"101": 97,
+"503": 87
+},
+"complete": false,
+"conf": null,
+"src": "https://www.ministeriodesalud.go.cr/index.php/biblioteca-de-archivos-left/documentos-ministerio-de-salud/material-informativo/material-publicado/boletines/boletines-vigilancia-vs-enfermedades-de-transmision-vectorial/boletines-epidemiologicos-2026/11343-boletin-epidemiologico-n-44-6/file",
+"pub": "27 de noviembre de 2026"
+},
+{
+"w": 46,
+"end": "2026-11-21",
+"total": 1543,
+"reg": {
+"Chorotega": 850,
+"Central Norte": 284,
+"Central Sur": 232,
+"Pacífico Central": 62,
+"Huetar Caribe": 18,
+"Huetar Norte": 44,
+"Central Occidente": 27,
+"Central Este": 24,
+"Brunca": 2
+},
+"cant": {
+"510": 436,
+"201": 210,
+"505": 199,
+"101": 113,
+"503": 96
+},
+"complete": false,
+"conf": null,
+"src": "https://www.ministeriodesalud.go.cr/index.php/biblioteca-de-archivos-left/documentos-ministerio-de-salud/material-informativo/material-publicado/boletines/boletines-vigilancia-vs-enfermedades-de-transmision-vectorial/boletines-epidemiologicos-2026/11354-boletin-epidemiologico-n-45-6/file",
+"pub": "4 de noviembre de 2026"
+},
+{
+"w": 47,
+"end": "2026-11-28",
+"total": 1636,
+"reg": {
+"Chorotega": 889,
+"Central Norte": 297,
+"Central Sur": 245,
+"Pacífico Central": 71,
+"Huetar Caribe": 36,
+"Huetar Norte": 44,
+"Central Occidente": 28,
+"Central Este": 24,
+"Brunca": 2
+},
+"cant": {
+"510": 463,
+"201": 218,
+"505": 201,
+"101": 120,
+"503": 96
+},
+"complete": false,
+"conf": null,
+"src": "https://www.ministeriodesalud.go.cr/index.php/biblioteca-de-archivos-left/documentos-ministerio-de-salud/material-informativo/material-publicado/boletines/boletines-vigilancia-vs-enfermedades-de-transmision-vectorial/boletines-epidemiologicos-2026/11363-boletin-epidemiologico-n-46-6/file",
+"pub": "11 de diciembre de 2026"
+},
+{
+"w": 48,
+"end": "2026-12-05",
+"total": 1796,
+"reg": {
+"Chorotega": 969,
+"Central Norte": 313,
+"Central Sur": 287,
+"Pacífico Central": 82,
+"Huetar Caribe": 46,
+"Huetar Norte": 44,
+"Central Occidente": 28,
+"Central Este": 25,
+"Brunca": 2
+},
+"cant": {
+"510": 456,
+"505": 232,
+"201": 223,
+"101": 155,
+"503": 110
+},
+"complete": false,
+"conf": null,
+"src": "https://www.ministeriodesalud.go.cr/index.php/biblioteca-de-archivos-left/documentos-ministerio-de-salud/material-informativo/material-publicado/boletines/boletines-vigilancia-vs-enfermedades-de-transmision-vectorial/boletines-epidemiologicos-2026/11417-boletin-epidemiologico-n-47-4/file",
+"pub": "18 de diciembre de 2026"
+}
+],
+"regions": {
+"Chorotega": [
+"501",
+"502",
+"503",
+"504",
+"505",
+"506",
+"507",
+"508",
+"509",
+"510",
+"511",
+"213"
+],
+"Central Norte": [
+"201",
+"203",
+"205",
+"208",
+"216",
+"401",
+"402",
+"403",
+"404",
+"405",
+"406",
+"407",
+"408",
+"409",
+"410"
+],
+"Central Sur": [
+"101",
+"102",
+"103",
+"104",
+"106",
+"107",
+"108",
+"109",
+"110",
+"111",
+"112",
+"113",
+"114",
+"115",
+"116",
+"118"
+],
+"Pacífico Central": [
+"601",
+"602",
+"604",
+"606",
+"609",
+"611",
+"612",
+"204",
+"209"
+],
+"Huetar Caribe": [
+"701",
+"702",
+"703",
+"704",
+"705",
+"706"
+],
+"Huetar Norte": [
+"210",
+"214",
+"215"
+],
+"Central Occidente": [
+"202",
+"206",
+"207",
+"211",
+"212"
+],
+"Central Este": [
+"301",
+"302",
+"303",
+"304",
+"305",
+"306",
+"307",
+"308",
+"105",
+"117",
+"120"
+],
+"Brunca": [
+"119",
+"603",
+"605",
+"607",
+"608",
+"610",
+"613"
+]
+},
+"cantons": {
+"101": {
+"n": "San José",
+"p": "San José",
+"r": "Central Sur",
+"pop": 354014,
+"at": [
+9.9339,
+-84.0849
+]
+},
+"102": {
+"n": "Escazú",
+"p": "San José",
+"r": "Central Sur",
+"pop": 71476,
+"at": [
+9.9189,
+-84.1399
+]
+},
+"103": {
+"n": "Desamparados",
+"p": "San José",
+"r": "Central Sur",
+"pop": 245987,
+"at": [
+9.8975,
+-84.0635
+]
+},
+"104": {
+"n": "Puriscal",
+"p": "San José",
+"r": "Central Sur",
+"pop": 39367,
+"at": [
+9.7183,
+-84.3918
+]
+},
+"105": {
+"n": "Tarrazú",
+"p": "San José",
+"r": "Central Este",
+"pop": 18023,
+"at": [
+9.5939,
+-84.0772
+]
+},
+"106": {
+"n": "Aserrí",
+"p": "San José",
+"r": "Central Sur",
+"pop": 62991,
+"at": [
+9.8614,
+-84.0927
+]
+},
+"107": {
+"n": "Mora",
+"p": "San José",
+"r": "Central Sur",
+"pop": 28855,
+"at": [
+9.8838,
+-84.2829
+]
+},
+"108": {
+"n": "Goicoechea",
+"p": "San José",
+"r": "Central Sur",
+"pop": 140608,
+"at": [
+9.9576,
+-83.9901
+]
+},
+"109": {
+"n": "Santa Ana",
+"p": "San José",
+"r": "Central Sur",
+"pop": 62564,
+"at": [
+9.9326,
+-84.1826
+]
+},
+"110": {
+"n": "Alajuelita",
+"p": "San José",
+"r": "Central Sur",
+"pop": 98220,
+"at": [
+9.9029,
+-84.1004
+]
+},
+"111": {
+"n": "Vázquez de Coronado",
+"p": "San José",
+"r": "Central Sur",
+"pop": 72325,
+"at": [
+10.0559,
+-83.9587
+]
+},
+"112": {
+"n": "Acosta",
+"p": "San José",
+"r": "Central Sur",
+"pop": 22032,
+"at": [
+9.7463,
+-84.2287
+]
+},
+"113": {
+"n": "Tibás",
+"p": "San José",
+"r": "Central Sur",
+"pop": 85616,
+"at": [
+9.9584,
+-84.082
+]
+},
+"114": {
+"n": "Moravia",
+"p": "San José",
+"r": "Central Sur",
+"pop": 61682,
+"at": [
+10.0082,
+-84.0207
+]
+},
+"115": {
+"n": "Montes de Oca",
+"p": "San José",
+"r": "Central Sur",
+"pop": 61077,
+"at": [
+9.9432,
+-84.0179
+]
+},
+"116": {
+"n": "Turrubares",
+"p": "San José",
+"r": "Central Sur",
+"pop": 7442,
+"at": [
+9.7543,
+-84.5058
+]
+},
+"117": {
+"n": "Dota",
+"p": "San José",
+"r": "Central Este",
+"pop": 7794,
+"at": [
+9.5803,
+-83.8857
+]
+},
+"118": {
+"n": "Curridabat",
+"p": "San José",
+"r": "Central Sur",
+"pop": 79629,
+"at": [
+9.9139,
+-84.0359
+]
+},
+"119": {
+"n": "Pérez Zeledón",
+"p": "San José",
+"r": "Brunca",
+"pop": 133181,
+"at": [
+9.3544,
+-83.7038
+]
+},
+"120": {
+"n": "León Cortés Castro",
+"p": "San José",
+"r": "Central Este",
+"pop": 13558,
+"at": [
+9.6956,
+-84.0707
+]
+},
+"201": {
+"n": "Alajuela",
+"p": "Alajuela",
+"r": "Central Norte",
+"pop": 330209,
+"at": [
+10.0172,
+-84.2127
+]
+},
+"202": {
+"n": "San Ramón",
+"p": "Alajuela",
+"r": "Central Occidente",
+"pop": 93039,
+"at": [
+10.088,
+-84.4702
+]
+},
+"203": {
+"n": "Grecia",
+"p": "Alajuela",
+"r": "Central Norte",
+"pop": 81383,
+"at": [
+10.0724,
+-84.3112
+]
+},
+"204": {
+"n": "San Mateo",
+"p": "Alajuela",
+"r": "Pacífico Central",
+"pop": 7582,
+"at": [
+9.9363,
+-84.522
+]
+},
+"205": {
+"n": "Atenas",
+"p": "Alajuela",
+"r": "Central Norte",
+"pop": 30711,
+"at": [
+9.9749,
+-84.3789
+]
+},
+"206": {
+"n": "Naranjo",
+"p": "Alajuela",
+"r": "Central Occidente",
+"pop": 50576,
+"at": [
+10.0987,
+-84.3782
+]
+},
+"207": {
+"n": "Palmares",
+"p": "Alajuela",
+"r": "Central Occidente",
+"pop": 42976,
+"at": [
+10.0569,
+-84.4354
+]
+},
+"208": {
+"n": "Poás",
+"p": "Alajuela",
+"r": "Central Norte",
+"pop": 35882,
+"at": [
+10.0968,
+-84.2463
+]
+},
+"209": {
+"n": "Orotina",
+"p": "Alajuela",
+"r": "Pacífico Central",
+"pop": 25439,
+"at": [
+9.9119,
+-84.5234
+]
+},
+"210": {
+"n": "San Carlos",
+"p": "Alajuela",
+"r": "Huetar Norte",
+"pop": 213483,
+"at": [
+10.5625,
+-84.5164
+]
+},
+"211": {
+"n": "Zarcero",
+"p": "Alajuela",
+"r": "Central Occidente",
+"pop": 14903,
+"at": [
+10.1845,
+-84.3916
+]
+},
+"212": {
+"n": "Sarchí",
+"p": "Alajuela",
+"r": "Central Occidente",
+"pop": 22942,
+"at": [
+10.0897,
+-84.3475
+]
+},
+"213": {
+"n": "Upala",
+"p": "Alajuela",
+"r": "Chorotega",
+"pop": 57349,
+"at": [
+10.8991,
+-85.0137
+]
+},
+"214": {
+"n": "Los Chiles",
+"p": "Alajuela",
+"r": "Huetar Norte",
+"pop": 37921,
+"at": [
+11.0325,
+-84.7154
+]
+},
+"215": {
+"n": "Guatuso",
+"p": "Alajuela",
+"r": "Huetar Norte",
+"pop": 20108,
+"at": [
+10.6966,
+-84.8207
+]
+},
+"216": {
+"n": "Río Cuarto",
+"p": "Alajuela",
+"r": "Central Norte",
+"pop": 18279,
+"at": [
+10.3435,
+-84.2168
+]
+},
+"301": {
+"n": "Cartago",
+"p": "Cartago",
+"r": "Central Este",
+"pop": 163577,
+"at": [
+9.8637,
+-83.9195
+]
+},
+"302": {
+"n": "Paraíso",
+"p": "Cartago",
+"r": "Central Este",
+"pop": 61643,
+"at": [
+9.8385,
+-83.8666
+]
+},
+"303": {
+"n": "La Unión",
+"p": "Cartago",
+"r": "Central Este",
+"pop": 114757,
+"at": [
+9.9031,
+-83.9897
+]
+},
+"304": {
+"n": "Jiménez",
+"p": "Cartago",
+"r": "Central Este",
+"pop": 15716,
+"at": [
+9.8343,
+-83.7218
+]
+},
+"305": {
+"n": "Turrialba",
+"p": "Cartago",
+"r": "Central Este",
+"pop": 68367,
+"at": [
+9.9037,
+-83.6836
+]
+},
+"306": {
+"n": "Alvarado",
+"p": "Cartago",
+"r": "Central Este",
+"pop": 15208,
+"at": [
+9.9462,
+-83.8048
+]
+},
+"307": {
+"n": "Oreamuno",
+"p": "Cartago",
+"r": "Central Este",
+"pop": 48905,
+"at": [
+9.9739,
+-83.8649
+]
+},
+"308": {
+"n": "El Guarco",
+"p": "Cartago",
+"r": "Central Este",
+"pop": 45365,
+"at": [
+9.7539,
+-83.9427
+]
+},
+"401": {
+"n": "Heredia",
+"p": "Heredia",
+"r": "Central Norte",
+"pop": 147402,
+"at": [
+9.9987,
+-84.1159
+]
+},
+"402": {
+"n": "Barva",
+"p": "Heredia",
+"r": "Central Norte",
+"pop": 49209,
+"at": [
+10.0202,
+-84.1245
+]
+},
+"403": {
+"n": "Santo Domingo",
+"p": "Heredia",
+"r": "Central Norte",
+"pop": 50201,
+"at": [
+9.9812,
+-84.0898
+]
+},
+"404": {
+"n": "Santa Bárbara",
+"p": "Heredia",
+"r": "Central Norte",
+"pop": 45465,
+"at": [
+10.0642,
+-84.148
+]
+},
+"405": {
+"n": "San Rafael",
+"p": "Heredia",
+"r": "Central Norte",
+"pop": 57116,
+"at": [
+10.0182,
+-84.0947
+]
+},
+"406": {
+"n": "San Isidro",
+"p": "Heredia",
+"r": "Central Norte",
+"pop": 23603,
+"at": [
+10.0287,
+-84.0412
+]
+},
+"407": {
+"n": "Belén",
+"p": "Heredia",
+"r": "Central Norte",
+"pop": 26608,
+"at": [
+9.9811,
+-84.1772
+]
+},
+"408": {
+"n": "Flores",
+"p": "Heredia",
+"r": "Central Norte",
+"pop": 22301,
+"at": [
+10.0071,
+-84.1558
+]
+},
+"409": {
+"n": "San Pablo",
+"p": "Heredia",
+"r": "Central Norte",
+"pop": 30478,
+"at": [
+9.9956,
+-84.0966
+]
+},
+"410": {
+"n": "Sarapiquí",
+"p": "Heredia",
+"r": "Central Norte",
+"pop": 98224,
+"at": [
+10.4833,
+-84.0167
+]
+},
+"501": {
+"n": "Liberia",
+"p": "Guanacaste",
+"r": "Chorotega",
+"pop": 82551,
+"at": [
+10.6352,
+-85.4378
+]
+},
+"502": {
+"n": "Nicoya",
+"p": "Guanacaste",
+"r": "Chorotega",
+"pop": 59232,
+"at": [
+10.1504,
+-85.4509
+]
+},
+"503": {
+"n": "Santa Cruz",
+"p": "Guanacaste",
+"r": "Chorotega",
+"pop": 74052,
+"at": [
+10.2605,
+-85.5851
+]
+},
+"504": {
+"n": "Bagaces",
+"p": "Guanacaste",
+"r": "Chorotega",
+"pop": 25828,
+"at": [
+10.5254,
+-85.2554
+]
+},
+"505": {
+"n": "Carrillo",
+"p": "Guanacaste",
+"r": "Chorotega",
+"pop": 50493,
+"at": [
+10.4446,
+-85.5515
+]
+},
+"506": {
+"n": "Cañas",
+"p": "Guanacaste",
+"r": "Chorotega",
+"pop": 32892,
+"at": [
+10.4311,
+-85.0982
+]
+},
+"507": {
+"n": "Abangares",
+"p": "Guanacaste",
+"r": "Chorotega",
+"pop": 20130,
+"at": [
+10.238,
+-84.9894
+]
+},
+"508": {
+"n": "Tilarán",
+"p": "Guanacaste",
+"r": "Chorotega",
+"pop": 24907,
+"at": [
+10.467,
+-84.9677
+]
+},
+"509": {
+"n": "Nandayure",
+"p": "Guanacaste",
+"r": "Chorotega",
+"pop": 11440,
+"at": [
+10.0333,
+-85.2
+]
+},
+"510": {
+"n": "La Cruz",
+"p": "Guanacaste",
+"r": "Chorotega",
+"pop": 28354,
+"at": [
+11.0738,
+-85.6327
+]
+},
+"511": {
+"n": "Hojancha",
+"p": "Guanacaste",
+"r": "Chorotega",
+"pop": 7190,
+"at": [
+10.0581,
+-85.4181
+]
+},
+"601": {
+"n": "Puntarenas",
+"p": "Puntarenas",
+"r": "Pacífico Central",
+"pop": 145587,
+"at": [
+9.9769,
+-84.8379
+]
+},
+"602": {
+"n": "Esparza",
+"p": "Puntarenas",
+"r": "Pacífico Central",
+"pop": 35824,
+"at": [
+9.992,
+-84.6663
+]
+},
+"603": {
+"n": "Buenos Aires",
+"p": "Puntarenas",
+"r": "Brunca",
+"pop": 55458,
+"at": [
+9.173,
+-83.3328
+]
+},
+"604": {
+"n": "Montes de Oro",
+"p": "Puntarenas",
+"r": "Pacífico Central",
+"pop": 15025,
+"at": [
+10.1398,
+-84.7152
+]
+},
+"605": {
+"n": "Osa",
+"p": "Puntarenas",
+"r": "Brunca",
+"pop": 29437,
+"at": [
+8.8633,
+-83.5454
+]
+},
+"606": {
+"n": "Quepos",
+"p": "Puntarenas",
+"r": "Pacífico Central",
+"pop": 35325,
+"at": [
+9.4306,
+-84.1623
+]
+},
+"607": {
+"n": "Golfito",
+"p": "Puntarenas",
+"r": "Brunca",
+"pop": 31952,
+"at": [
+8.6033,
+-83.1134
+]
+},
+"608": {
+"n": "Coto Brus",
+"p": "Puntarenas",
+"r": "Brunca",
+"pop": 35375,
+"at": [
+8.9492,
+-83.0717
+]
+},
+"609": {
+"n": "Parrita",
+"p": "Puntarenas",
+"r": "Pacífico Central",
+"pop": 22823,
+"at": [
+9.5217,
+-84.3229
+]
+},
+"610": {
+"n": "Corredores",
+"p": "Puntarenas",
+"r": "Brunca",
+"pop": 53551,
+"at": [
+8.5386,
+-82.9686
+]
+},
+"611": {
+"n": "Garabito",
+"p": "Puntarenas",
+"r": "Pacífico Central",
+"pop": 29434,
+"at": [
+9.7264,
+-84.6071
+]
+},
+"612": {
+"n": "Monteverde",
+"p": "Puntarenas",
+"r": "Pacífico Central",
+"pop": 4857,
+"at": [
+10.2861,
+-84.8264
+]
+},
+"613": {
+"n": "Puerto Jiménez",
+"p": "Puntarenas",
+"r": "Brunca",
+"pop": 14253,
+"at": [
+8.5377,
+-83.3062
+]
+},
+"701": {
+"n": "Limón",
+"p": "Limón",
+"r": "Huetar Caribe",
+"pop": 91772,
+"at": [
+9.9907,
+-83.036
+]
+},
+"702": {
+"n": "Pococí",
+"p": "Limón",
+"r": "Huetar Caribe",
+"pop": 157218,
+"at": [
+10.4497,
+-83.7118
+]
+},
+"703": {
+"n": "Siquirres",
+"p": "Limón",
+"r": "Huetar Caribe",
+"pop": 57162,
+"at": [
+10.0975,
+-83.5066
+]
+},
+"704": {
+"n": "Talamanca",
+"p": "Limón",
+"r": "Huetar Caribe",
+"pop": 46659,
+"at": [
+9.6,
+-82.7833
+]
+},
+"705": {
+"n": "Matina",
+"p": "Limón",
+"r": "Huetar Caribe",
+"pop": 45677,
+"at": [
+10.0836,
+-83.2843
+]
+},
+"706": {
+"n": "Guácimo",
+"p": "Limón",
+"r": "Huetar Caribe",
+"pop": 59387,
+"at": [
+10.2129,
+-83.6879
+]
+}
+},
+"outbreaks": [
+{
+"n": "Playa Langosta",
+"lat": 10.2856,
+"lon": -85.852,
+"date": "2026-07-01",
+"canton": "503",
+"txt": "First outbreak with local spread. 4 confirmed and 17 probable cases when announced.",
+"url": "https://observador.cr/identifican-cuatro-casos-confirmados-y-17-probables-de-chikungunya-en-playa-langosta-de-santa-cruz/"
+},
+{
+"n": "El Coyol, Alajuela",
+"lat": 10.0013,
+"lon": -84.2612,
+"date": "2026-07-22",
+"canton": "201",
+"txt": "Second outbreak with local spread. 13 confirmed cases by July 22.",
+"url": "https://observador.cr/costa-rica-ya-registra-transmision-local-de-chikungunya-de-11-a-47-casos-estados-unidos-alerta-a-viajeros/"
+},
+{
+"n": "Pavas, San José",
+"lat": 9.9425,
+"lon": -84.1336,
+"date": "2026-09",
+"canton": "101",
+"txt": "Local spread confirmed in September. No separate count given.",
+"url": "https://observador.cr/casos-de-chikungunya-en-costa-rica-aumentaron-casi-un-50-y-se-acercan-a-los-mil/"
+},
+{
+"n": "La Carpio, San José",
+"lat": 9.9617,
+"lon": -84.1501,
+"date": "2026-12-08",
+"canton": "101",
+"txt": "Newest outbreak, confirmed December 8. No separate count given.",
+"url": "https://observador.cr/salud-confirma-brote-de-chikungunya-en-la-carpio-y-busca-a-personas-con-sintomas/"
+}
+]
+}

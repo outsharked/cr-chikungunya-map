@@ -1,0 +1,20 @@
+# Writes to the profile API are limited site-wide; reads are not.
+map $request_method $write_key { default "w"; GET ""; HEAD ""; }
+limit_req_zone $write_key zone=writes:64k rate=5r/s;
+
+server {
+    listen ${PORT};
+    root /app/site;
+    gzip on;
+    gzip_types text/css application/javascript application/json;
+    add_header X-Content-Type-Options nosniff;
+    location / { add_header Cache-Control "no-cache"; try_files $uri $uri/ =404; }
+    location /vendor/ { add_header Cache-Control "public, max-age=604800"; }
+    location ~ ^/(data(-20\d\d)?|status)\.json$ { root ${DATA_DIR}; add_header Cache-Control "no-cache"; }
+    location /api/ {
+        limit_req zone=writes burst=20 nodelay;
+        client_max_body_size 16k;
+        proxy_pass http://127.0.0.1:8081;
+    }
+    location = /healthz { access_log off; default_type text/plain; return 200 "ok"; }
+}

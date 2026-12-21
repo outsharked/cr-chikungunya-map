@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Costa Rica chikungunya map</title>
+<meta name="description" content="Interactive map of chikungunya cases reported in Costa Rica, from Ministry of Health weekly bulletins. Search for towns and pin destinations.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%230b4f5c'/><path d='M16 5a8 8 0 0 0-8 8c0 6 8 14 8 14s8-8 8-14a8 8 0 0 0-8-8z' fill='%23ffd23f'/></svg>">
+<link rel="stylesheet" href="style.css"></head><body>
+<header><div><h1 id="h1">Chikungunya in Costa Rica</h1><nav id="years" aria-label="Year" hidden></nav></div><p id="lede">Loading the latest Ministry of Health figures…</p></header>
+<p id="stale" role="alert" hidden></p>
+<main>
+<section id="stage" aria-label="Map">
+  <svg id="map" role="img" aria-label="Map of Costa Rica shaded by chikungunya cases per 100,000 people"></svg>
+  <div id="zoom"><button id="zin" aria-label="Zoom in">+</button><button id="zout" aria-label="Zoom out">−</button><button id="zfit" aria-label="Show the whole country" title="Whole country"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 6V2h4M12 2h4v4M16 12v4h-4M6 16H2v-4"/></svg></button></div>
+  <div id="key"><b id="keyt">Cases per 100,000 people</b><div id="ramp"></div><p><i class="hatch"></i>Regional average: no separate canton count</p><p><i class="dot"></i>Named outbreak</p></div>
+</section>
+<section id="time" aria-label="Timeline">
+  <div class="row"><strong id="when"></strong><div class="seg" role="group" aria-label="Period shown"><button id="mall" aria-pressed="true">All year to date</button><button id="mnew" aria-pressed="false">Last 4 weeks</button><button id="mwk" aria-pressed="false">Single week</button></div></div>
+  <svg id="bars" aria-hidden="true"></svg>
+  <div class="row"><button id="play" aria-label="Play the year">Play</button><input id="week" type="range" aria-label="Week"><button id="prev" aria-label="Previous week">‹</button><button id="next" aria-label="Next week">›</button></div>
+</section>
+<aside>
+<div class="tabs" role="group" aria-label="Panel"><button id="vd" aria-pressed="true">Destinations</button><button id="vr" aria-pressed="false">Regions</button></div>
+<div id="pd">
+  <h2 id="ttl">Your destinations</h2>
+  <p id="by" hidden></p>
+  <div id="find"><input id="q" type="search" placeholder="Add a city, beach or park" autocomplete="off" role="combobox" aria-expanded="false" aria-label="Add a destination" aria-controls="hits" aria-autocomplete="list"><ul id="hits" role="listbox" hidden></ul></div>
+  <p id="note" role="status"></p>
+  <ol id="pins"></ol>
+  <section id="share">
+    <form id="mk"><label for="pname">Save this list as a named profile to share</label><div><input id="pname" maxlength="60" required placeholder="Family trip, March" autocomplete="off"><button>Save</button></div></form>
+    <div id="own" hidden><label for="link">Anyone with this link can view the list</label><div><input id="link" readonly><button id="copy">Copy link</button></div><p><button id="ren" class="t">Rename</button><button id="del" class="t">Delete profile</button></p></div>
+    <button id="fork" hidden>Copy to my destinations</button>
+    <p id="smsg" role="status"></p>
+    <nav id="mine" aria-label="Your profiles"></nav>
+  </section>
+</div>
+<div id="pr" hidden>
+  <h2>Cases by health region</h2>
+  <p class="hint">Point at or tap a region to outline it on the map.</p>
+  <table id="tab"><thead><tr><th>Region</th><th>Cases</th><th>Per 100,000</th><th id="thn">Last 4 weeks</th></tr></thead><tbody></tbody></table>
+</div>
+</aside>
+</main>
+<section id="more">
+  <div><h2>How to read this</h2>
+  <p>Counts are cumulative reported cases, both lab-confirmed and probable. The Ministry publishes totals for nine health regions, plus separate counts for only the five or six cantons with the most cases. Everywhere else, the map shows the average for the rest of that region.</p>
+  <p>Few cases on the map does not mean no risk. Reporting lags by about two weeks, mild cases go uncounted, and earlier weeks are sometimes revised down.</p>
+  <p id="n26">Before week 29 (July 25) the Ministry counted confirmed cases only, so the jump that week is partly a change in counting.</p>
+  <p>The CDC says northwest Costa Rica has an outbreak and recommends vaccination for travelers visiting an outbreak area. <a href="https://wwwnc.cdc.gov/travel/notices/level2/chikungunya-costa-rica">Read the CDC notice</a> and ask a travel clinic, particularly if anyone is pregnant.</p>
+  <p id="src"></p></div>
+</section>
+<div id="tip" hidden></div>
+<script src="vendor/d3.min.js"></script><script src="vendor/topojson-client.min.js"></script><script src="app.js"></script>
+</body></html>
